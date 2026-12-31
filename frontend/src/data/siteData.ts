@@ -13,12 +13,11 @@ export const SITE_INFO = {
   primaryEmail: "eternityevent7@gmail.com",
   workingHours: "Mon – Sun: 10:00 AM – 8:00 PM",
   socials: {
-    instagram: "https://instagram.com/eternityeventss",
+    instagram: "https://www.instagram.com/eternityeventss/",
     instagramHandle: "@eternityeventss",
     weddingwire:
       "https://www.weddingwire.in/wedding-planners/eternity-events--e370422",
-    linkedin: "https://in.linkedin.com/company/eternityevents",
-    youtube: "https://www.youtube.com/@eternityeventsnashik",
+    youtube: "https://www.youtube.com/@eternityevents",
     facebook: "https://www.facebook.com/eternityeventsnashik",
   },
   rating: {

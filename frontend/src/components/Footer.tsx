@@ -10,7 +10,6 @@ import {
 import {
   InstagramIcon,
   YoutubeIcon,
-  LinkedinIcon,
 } from "@/components/SocialIcons";
 import { SITE_INFO } from "@/data/siteData";
 
@@ -170,15 +169,6 @@ export default function Footer() {
                   className="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-[#FAF6F0]/80 hover:border-gold hover:text-gold transition-colors"
                 >
                   <YoutubeIcon className="w-4 h-4" />
-                </a>
-                <a
-                  href={SITE_INFO.socials.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  className="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center text-[#FAF6F0]/80 hover:border-gold hover:text-gold transition-colors"
-                >
-                  <LinkedinIcon className="w-4 h-4" />
                 </a>
               </div>
             </div>

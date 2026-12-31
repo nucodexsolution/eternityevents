@@ -8,7 +8,6 @@ import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
 import {
   InstagramIcon,
   YoutubeIcon,
-  LinkedinIcon,
 } from "@/components/SocialIcons";
 import { SERVICES, SITE_INFO } from "@/data/siteData";
 
@@ -163,15 +162,6 @@ export default function Navbar() {
               className="p-2 text-charcoal/75 hover:text-gold-dark transition-colors"
             >
               <YoutubeIcon className="w-4 h-4" />
-            </a>
-            <a
-              href={SITE_INFO.socials.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className="p-2 text-charcoal/75 hover:text-gold-dark transition-colors"
-            >
-              <LinkedinIcon className="w-4 h-4" />
             </a>
           </div>
           <Link
