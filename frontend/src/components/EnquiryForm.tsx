@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
-import { API_BASE_URL, SITE_INFO } from "@/data/siteData";
+import { SITE_INFO } from "@/data/siteData";
 
 interface EnquiryFormProps {
   defaultEventType?: string;
@@ -42,7 +42,7 @@ export default function EnquiryForm({
 
     setSubmitting(true);
     try {
-      const res = await fetch(`${API_BASE_URL}/api/enquiries`, {
+      const res = await fetch("/api/enquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...form, source_page: sourcePage }),
@@ -52,12 +52,11 @@ export default function EnquiryForm({
         const data = await res.json();
         setSubmittedId(data.id || "ENQ-RECEIVED");
       } else {
-        // Fallback reference ID if backend isn't running locally
-        setSubmittedId(`EE-${Math.floor(100000 + Math.random() * 900000)}`);
+        const err = await res.json().catch(() => null);
+        setErrorMsg(err?.error || "Could not submit your enquiry. Please try again.");
       }
     } catch {
-      // Graceful fallback so static/preview mode still works seamlessly
-      setSubmittedId(`EE-${Math.floor(100000 + Math.random() * 900000)}`);
+      setErrorMsg("Network error submitting enquiry. Please try WhatsApp or call us.");
     } finally {
       setSubmitting(false);
     }
