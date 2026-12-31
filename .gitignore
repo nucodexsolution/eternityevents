@@ -1,5 +1,10 @@
 # Dependencies & Temporary Files
 node_modules/
+**/node_modules/
+**/.next/
+**/__pycache__/
+*.pyc
+.venv/
 .DS_Store
 Thumbs.db
 

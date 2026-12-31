@@ -1,0 +1,112 @@
+{
+  "featured_video": {
+    "title": "Eternity Events | Celebration Highlight Film",
+    "subtitle": "Experience the grandeur, floral artistry, and heartfelt moments crafted by Eternity Events.",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=6Wvnraob040",
+    "embed_url": "https://www.youtube.com/embed/6Wvnraob040?autoplay=1&rel=0",
+    "poster": "/images/home-hero-banner.png",
+    "duration": "Highlight Film"
+  },
+  "reels": [
+    {
+      "id": "reel-1",
+      "title": "Luxury Wedding Showcase",
+      "category": "Wedding Film",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dgo9iDaycOy/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/Dgo9iDaycOy/embed/captioned/",
+      "thumbnail": "/images/home-hero-banner.png",
+      "duration": "Reel",
+      "featured": true
+    },
+    {
+      "id": "reel-2",
+      "title": "Bespoke Event Decor",
+      "category": "Event Decor",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DZ-UWocoCnr/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DZ-UWocoCnr/embed/captioned/",
+      "thumbnail": "/images/portfolio-reception-tablescape.png",
+      "duration": "Reel",
+      "featured": true
+    },
+    {
+      "id": "reel-3",
+      "title": "Haldi & Sangeet Moments",
+      "category": "Haldi & Sangeet",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DSVSbDniELv/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DSVSbDniELv/embed/captioned/",
+      "thumbnail": "/images/service-engagement-haldi.png",
+      "duration": "Reel",
+      "featured": true
+    },
+    {
+      "id": "reel-4",
+      "title": "Grand Reception Styling",
+      "category": "Event Decor",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhM-tgvSLrs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DhM-tgvSLrs/embed/captioned/",
+      "thumbnail": "/images/services-hero-banner.png",
+      "duration": "Reel",
+      "featured": true
+    },
+    {
+      "id": "reel-5",
+      "title": "Behind the Scenes Magic",
+      "category": "Behind the Scenes",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhIw-EEICVA/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DhIw-EEICVA/embed/captioned/",
+      "thumbnail": "/images/about-team-planning.png",
+      "duration": "Reel",
+      "featured": false
+    },
+    {
+      "id": "reel-6",
+      "title": "Celebration Highlights",
+      "category": "Wedding Film",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhVVpkYy9HH/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DhVVpkYy9HH/embed/captioned/",
+      "thumbnail": "/images/about-section-image.png",
+      "duration": "Reel",
+      "featured": false
+    },
+    {
+      "id": "review-reel-1",
+      "title": "Client Review Story I",
+      "category": "Client Reviews",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DTDXuxMCKI_/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/DTDXuxMCKI_/embed/captioned/",
+      "thumbnail": "/images/home-hero-banner.png",
+      "duration": "Review",
+      "featured": false
+    },
+    {
+      "id": "review-reel-2",
+      "title": "Client Review Story II",
+      "category": "Client Reviews",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dhh6XYbgFHA/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/Dhh6XYbgFHA/embed/captioned/",
+      "thumbnail": "/images/portfolio-reception-tablescape.png",
+      "duration": "Review",
+      "featured": false
+    },
+    {
+      "id": "review-reel-3",
+      "title": "Client Review Story III",
+      "category": "Client Reviews",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dg9YPg9I-4y/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "embed_url": "https://www.instagram.com/reel/Dg9YPg9I-4y/embed/captioned/",
+      "thumbnail": "/images/service-engagement-haldi.png",
+      "duration": "Review",
+      "featured": false
+    }
+  ]
+}
