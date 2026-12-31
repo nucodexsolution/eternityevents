@@ -27,24 +27,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand Column */}
           <div className="space-y-4">
-            <Link href="/" className="inline-flex items-center gap-3">
-              <span className="w-14 h-14 rounded-full bg-white border border-gold/50 shadow-sm flex items-center justify-center overflow-hidden p-1 shrink-0">
-                <Image
-                  src="/images/eternity-logo.png"
-                  alt="Eternity Events Logo"
-                  width={56}
-                  height={56}
-                  className="w-full h-full object-contain scale-110"
-                />
-              </span>
-              <div>
-                <span className="block font-editorial text-xl tracking-[0.15em] uppercase font-semibold">
-                  Eternity Events
-                </span>
-                <span className="block text-xs text-gold italic">
-                  {SITE_INFO.tagline}
-                </span>
-              </div>
+            <Link href="/" className="inline-block">
+              <Image
+                src="/images/logo-horizontal.png"
+                alt="Eternity Events — We Create. You Celebrate."
+                width={220}
+                height={64}
+                className="h-14 w-auto object-contain"
+              />
             </Link>
             <p className="text-sm text-[#FAF6F0]/70 leading-relaxed">
               Luxury event management, bespoke wedding planning, and curated

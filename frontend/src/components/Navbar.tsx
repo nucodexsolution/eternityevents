@@ -42,27 +42,25 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-[#FAF6F0]/95 backdrop-blur-md border-b border-border-warm ${
-        scrolled ? "shadow-md" : "shadow-xs"
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-[#1A1512]/95 backdrop-blur-md border-b border-gold/20 ${
+        scrolled ? "shadow-lg" : "shadow-sm"
       }`}
     >
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
-        {/* Brand Logo (Round Medallion) */}
+        {/* Horizontal Transparent Brand Logo */}
         <Link
           href="/"
-          className="flex items-center gap-2.5 shrink-0 focus:outline-none group"
+          className="flex items-center shrink-0 focus:outline-none py-1"
           aria-label="Eternity Events Home"
         >
-          <span className="w-14 h-14 rounded-full bg-white border border-gold/50 shadow-sm flex items-center justify-center overflow-hidden p-1 group-hover:border-gold transition-colors">
-            <Image
-              src="/images/eternity-logo.png"
-              alt="Eternity Events"
-              width={56}
-              height={56}
-              className="w-full h-full object-contain scale-110"
-              priority
-            />
-          </span>
+          <Image
+            src="/images/logo-horizontal.png"
+            alt="Eternity Events — We Create. You Celebrate."
+            width={220}
+            height={64}
+            className="h-12 sm:h-14 w-auto object-contain"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav - single line, zero wrapping */}
@@ -88,8 +86,8 @@ export default function Navbar() {
                     href={link.href}
                     className={`inline-flex items-center gap-1 whitespace-nowrap text-[11px] xl:text-xs uppercase tracking-[0.08em] xl:tracking-[0.12em] py-2 transition-colors ${
                       isActive
-                        ? "text-gold-dark font-semibold border-b-2 border-gold"
-                        : "text-charcoal/85 hover:text-gold-dark font-medium"
+                        ? "text-gold font-semibold border-b-2 border-gold"
+                        : "text-[#FAF6F0]/90 hover:text-gold font-medium"
                     }`}
                   >
                     {link.label}
@@ -132,8 +130,8 @@ export default function Navbar() {
                 href={link.href}
                 className={`whitespace-nowrap text-[11px] xl:text-xs uppercase tracking-[0.08em] xl:tracking-[0.12em] py-2 transition-colors ${
                   isActive
-                    ? "text-gold-dark font-semibold border-b-2 border-gold"
-                    : "text-charcoal/85 hover:text-gold-dark font-medium"
+                    ? "text-gold font-semibold border-b-2 border-gold"
+                    : "text-[#FAF6F0]/90 hover:text-gold font-medium"
                 }`}
               >
                 {link.label}
@@ -150,7 +148,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="p-2 text-charcoal/75 hover:text-gold-dark transition-colors"
+              className="p-2 text-[#FAF6F0]/80 hover:text-gold transition-colors"
             >
               <InstagramIcon className="w-4 h-4" />
             </a>
@@ -159,7 +157,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
-              className="p-2 text-charcoal/75 hover:text-gold-dark transition-colors"
+              className="p-2 text-[#FAF6F0]/80 hover:text-gold transition-colors"
             >
               <YoutubeIcon className="w-4 h-4" />
             </a>
@@ -179,7 +177,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
-          className="lg:hidden p-2.5 text-charcoal hover:text-gold-dark transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+          className="lg:hidden p-2.5 text-[#FAF6F0] hover:text-gold transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
         >
           {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -187,15 +185,15 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden bg-[#FAF6F0] border-t border-border-warm px-5 py-6 space-y-3 max-h-[85vh] overflow-y-auto shadow-lg">
+        <div className="lg:hidden bg-[#1A1512] border-t border-gold/20 px-5 py-6 space-y-3 max-h-[85vh] overflow-y-auto shadow-lg">
           {NAV_LINKS.map((link) => (
             <div key={link.href}>
               <Link
                 href={link.href}
                 className={`block py-2.5 text-sm uppercase tracking-wider ${
                   pathname === link.href
-                    ? "text-gold-dark font-semibold"
-                    : "text-charcoal/90"
+                    ? "text-gold font-semibold"
+                    : "text-[#FAF6F0]/90"
                 }`}
               >
                 {link.label}
@@ -206,7 +204,7 @@ export default function Navbar() {
                     <Link
                       key={svc.slug}
                       href={`/services/${svc.slug}`}
-                      className="block py-1.5 text-xs text-muted hover:text-gold-dark"
+                      className="block py-1.5 text-xs text-[#FAF6F0]/75 hover:text-gold"
                     >
                       {svc.title}
                     </Link>
@@ -216,7 +214,7 @@ export default function Navbar() {
             </div>
           ))}
 
-          <div className="pt-4 border-t border-border-warm flex flex-col gap-3">
+          <div className="pt-4 border-t border-gold/20 flex flex-col gap-3">
             <Link
               href="/contact"
               className="btn-gold w-full py-3 rounded-full text-center text-xs font-semibold uppercase tracking-wider"
