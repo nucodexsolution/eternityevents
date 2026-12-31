@@ -237,6 +237,44 @@ export const SERVICES: ServiceItem[] = [
       },
     ],
   },
+  {
+    slug: "special-events-and-celebrations",
+    title: "Special Events & Celebrations",
+    shortTitle: "Special Events & Celebrations",
+    seoTitle: "Special Events & Celebrations in Nashik | Eternity Events",
+    heroHeading: "Special Events & Celebrations in Nashik",
+    description:
+      "Bespoke anniversary galas, cultural festivals, housewarmings, farewell soirées, and milestone gatherings crafted with signature elegance.",
+    image: "/images/about-section-image.png",
+    capabilities: [
+      {
+        title: "Milestone Anniversaries & Vow Renewals",
+        detail:
+          "Romantic candlelit dinners, floral arches, and intimate family celebration staging.",
+      },
+      {
+        title: "Cultural, Festive & Community Events",
+        detail:
+          "Traditional decor installations, festive lighting, and curated hospitality for seasonal gatherings.",
+      },
+      {
+        title: "Housewarmings & Naming Ceremonies",
+        detail:
+          "Warm floral entrances, auspicious traditional styling, and guest welcome hampers.",
+      },
+      {
+        title: "Custom Concept & Theme Execution",
+        detail:
+          "Tailored mood boards, personalized signage, and full on-site coordination from start to finish.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you customize decor for unique or non-traditional celebration themes?",
+        a: "Yes, we design bespoke concepts for any special milestone—from intimate home gatherings to grand resort celebrations.",
+      },
+    ],
+  },
 ];
 
 export interface PortfolioProject {

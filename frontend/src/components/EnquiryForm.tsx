@@ -211,6 +211,9 @@ export default function EnquiryForm({
             <option value="Event Production and Technical Management">
               Event Production and Technical Management
             </option>
+            <option value="Special Events & Celebrations">
+              Special Events &amp; Celebrations
+            </option>
           </select>
         </div>
 
