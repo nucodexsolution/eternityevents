@@ -198,15 +198,19 @@ export default function EnquiryForm({
             className="w-full px-4 py-2.5 rounded-xl bg-white border border-border-warm text-sm text-charcoal focus:outline-none focus:border-gold"
           >
             <option value="">Select event type</option>
-            <option value="Wedding Planning">Wedding Planning</option>
-            <option value="Wedding Decoration">Wedding Decoration</option>
-            <option value="Engagement & Haldi">Engagement &amp; Haldi</option>
-            <option value="Birthday Party">Birthday Party</option>
-            <option value="Baby Shower / Dohale Jevan">
-              Baby Shower / Dohale Jevan
+            <option value="Wedding Planning and Management">
+              Wedding Planning and Management
             </option>
-            <option value="Corporate Event">Corporate Event</option>
-            <option value="Destination Wedding">Destination Wedding</option>
+            <option value="Corporate Events">Corporate Events</option>
+            <option value="Social and Private Events">
+              Social and Private Events
+            </option>
+            <option value="Entertainment and Artist Management">
+              Entertainment and Artist Management
+            </option>
+            <option value="Event Production and Technical Management">
+              Event Production and Technical Management
+            </option>
           </select>
         </div>
 

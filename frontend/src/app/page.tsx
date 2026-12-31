@@ -6,10 +6,9 @@ import {
   Play,
   Heart,
   Sparkles,
-  Cake,
-  Baby,
   Briefcase,
-  Gem,
+  Music,
+  Sliders,
   Star,
 } from "lucide-react";
 import {
@@ -21,14 +20,17 @@ import {
 import ReelsShowcaseSection from "@/components/ReelsShowcaseSection";
 
 const SERVICE_ICONS: Record<string, React.ReactNode> = {
-  "wedding-planner-nashik": <Heart className="w-6 h-6 text-gold-dark" />,
-  "wedding-decoration-nashik": <Sparkles className="w-6 h-6 text-gold-dark" />,
-  "birthday-party-planner-nashik": <Cake className="w-6 h-6 text-gold-dark" />,
-  "baby-shower-decoration-nashik": <Baby className="w-6 h-6 text-gold-dark" />,
-  "corporate-event-management-nashik": (
-    <Briefcase className="w-6 h-6 text-gold-dark" />
+  "wedding-planning-and-management": (
+    <Heart className="w-6 h-6 text-gold-dark" />
   ),
-  "haldi-decoration-nashik": <Gem className="w-6 h-6 text-gold-dark" />,
+  "corporate-events": <Briefcase className="w-6 h-6 text-gold-dark" />,
+  "social-and-private-events": <Sparkles className="w-6 h-6 text-gold-dark" />,
+  "entertainment-and-artist-management": (
+    <Music className="w-6 h-6 text-gold-dark" />
+  ),
+  "event-production-and-technical-management": (
+    <Sliders className="w-6 h-6 text-gold-dark" />
+  ),
 };
 
 export default function HomePage() {
@@ -103,7 +105,7 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {SERVICES.map((svc) => (
               <Link
                 key={svc.slug}

@@ -44,242 +44,196 @@ export interface ServiceItem {
 
 export const SERVICES: ServiceItem[] = [
   {
-    slug: "wedding-planner-nashik",
-    title: "Wedding Planning",
-    shortTitle: "Wedding Planning",
-    seoTitle: "Wedding Planner in Nashik | Eternity Events",
-    heroHeading: "The Premier Luxury Wedding Planner in Nashik",
+    slug: "wedding-planning-and-management",
+    title: "Wedding Planning and Management",
+    shortTitle: "Wedding Planning & Management",
+    seoTitle: "Wedding Planning and Management in Nashik | Eternity Events",
+    heroHeading: "Wedding Planning and Management in Nashik",
     description:
-      "Turnkey wedding management from concept to teardown—venue scouting, hospitality, vendor orchestration, and seamless timeline execution.",
+      "Turnkey wedding management from concept to teardown—destination scouting, mandap & floral decor, Haldi & Sangeet styling, hospitality, and seamless execution.",
     image: "/images/home-hero-banner.png",
     capabilities: [
       {
-        title: "Venue Sourcing & Management",
+        title: "Venue Sourcing & Destination Logistics",
         detail:
-          "Finding luxury Nashik resorts, vineyard estates, lawns, and heritage banquet venues.",
+          "Scouting luxury Nashik resorts, vineyard estates, lawns, and destination venues with complete guest transit & hospitality.",
       },
       {
-        title: "Bespoke Decor & Floral Design",
+        title: "Mandap, Stage & Floral Decor",
         detail:
-          "Custom mandap installations, entrance styling, ambient lighting, and floral artistry.",
+          "Custom mandap architecture, entrance styling, Haldi & Mehendi setups, fairy light canopies, and reception tablescapes.",
       },
       {
-        title: "Vendor & Catering Coordination",
+        title: "Catering, F&B & Vendor Orchestration",
         detail:
-          "Curating photographers, multi-cuisine catering, entertainment, and live counters.",
+          "Curating multi-cuisine catering, live counters, photography, cinematography, and designer stationery.",
       },
       {
         title: "On-Site Day-Of Execution",
         detail:
-          "Comprehensive timeline management, guest hospitality, and seamless rituals.",
+          "Comprehensive timeline management, guest check-in hampers, Baraat coordination, and seamless rituals.",
       },
     ],
     faqs: [
       {
-        q: "How early should we book a wedding planner in Nashik?",
+        q: "How early should we book wedding planning in Nashik?",
         a: "We recommend booking 4 to 8 months in advance for full-scale weddings so we can lock in preferred venues and decor production timelines.",
       },
       {
-        q: "Do you plan destination weddings in Nashik wine country & beyond?",
-        a: "Yes. We manage celebrations across Nashik, Igatpuri, Trimbakeshwar, Lonavala, Pune, Mumbai, Goa, and Udaipur.",
-      },
-      {
-        q: "Can you assist with guest hospitality and hotel bookings?",
-        a: "Yes, our team handles guest check-in coordination, welcome hampers, airport/station transfers, and room block management.",
+        q: "Do you plan destination weddings beyond Nashik?",
+        a: "Yes. We manage celebrations across Nashik, Igatpuri, Trimbakeshwar, Lonavala, Pune, Mumbai, Goa, and Rajasthan.",
       },
     ],
   },
   {
-    slug: "wedding-decoration-nashik",
-    title: "Wedding Decoration",
-    shortTitle: "Wedding Decoration",
-    seoTitle: "Wedding Decorators in Nashik | Eternity Events",
-    heroHeading: "Bespoke Wedding Decoration in Nashik",
-    description:
-      "Exquisite floral installations, custom mandap architecture, stage styling, fairy light canopies, and thematic reception tablescapes.",
-    image: "/images/portfolio-reception-tablescape.png",
-    capabilities: [
-      {
-        title: "Mandap & Stage Architecture",
-        detail:
-          "Symmetrical floral mandaps, crystal chandeliers, and custom backdrop structures.",
-      },
-      {
-        title: "Floral & Candlelight Styling",
-        detail:
-          "Fresh ivory florals, cascading blooms, brass urns, and warm ambient candle styling.",
-      },
-      {
-        title: "Reception Tablescapes",
-        detail:
-          "Curated centerpieces, runner florals, linen palettes, and personalized stationery.",
-      },
-      {
-        title: "Entrance & Photobooths",
-        detail:
-          "Statement welcome arches, aisle runners, and interactive guest photo corners.",
-      },
-    ],
-    faqs: [
-      {
-        q: "Can we customize the color palette and floral style?",
-        a: "Every decor concept is tailored to your venue, lighting, and personal aesthetic—from warm ivory & champagne to vibrant traditional palettes.",
-      },
-      {
-        q: "Do you handle venue lighting and trussing?",
-        a: "Yes, our production team coordinates architectural uplighting, fairy canopies, and sound/AV staging.",
-      },
-    ],
-  },
-  {
-    slug: "birthday-party-planner-nashik",
-    title: "Birthday Parties",
-    shortTitle: "Birthday Parties",
-    seoTitle: "Birthday Party Planner in Nashik | Eternity Events",
-    heroHeading: "Memorable Birthday Party Planning in Nashik",
-    description:
-      "Imaginative themes, custom balloon & floral arches, LED neon signage, entertainment, and joyful milestone celebrations.",
-    image: "/images/service-birthday-celebration.png",
-    capabilities: [
-      {
-        title: "Custom Theme Backdrops",
-        detail:
-          "Bespoke 3D backdrops, pastel balloon installations, and personalized signage.",
-      },
-      {
-        title: "Entertainment & Emcees",
-        detail:
-          "Engaging hosts, games, magic shows, live music, and kids/adult activity zones.",
-      },
-      {
-        title: "Dessert & Cake Styling",
-        detail:
-          "Coordinated dessert tables, floral plinths, and themed lighting.",
-      },
-      {
-        title: "End-to-End Setup & Teardown",
-        detail:
-          "Punctual installation at homes, lawns, cafes, or banquet halls.",
-      },
-    ],
-    faqs: [
-      {
-        q: "Do you organize both intimate home birthdays and grand milestone parties?",
-        a: "Yes, we design intimate apartment setups as well as large banquet milestone celebrations for 1st, 25th, and 50th birthdays.",
-      },
-    ],
-  },
-  {
-    slug: "baby-shower-decoration-nashik",
-    title: "Baby Showers",
-    shortTitle: "Baby Showers",
-    seoTitle: "Baby Shower & Dohale Jevan Decoration in Nashik | Eternity Events",
-    heroHeading: "Thoughtful Baby Showers & Dohale Jevan in Nashik",
-    description:
-      "Intimate, tasteful gatherings with soft floral arrangements, traditional swings, custom cutouts, and warm family hospitality.",
-    image: "/images/about-section-image.png",
-    capabilities: [
-      {
-        title: "Dohale Jevan & Namkaran",
-        detail:
-          "Traditional floral swings (jhula), marigold & rose accents, and cultural styling.",
-      },
-      {
-        title: "Pastel & Ivory Themes",
-        detail:
-          "Delicate arches, welcome boards, and cozy lounge seating for expecting parents.",
-      },
-      {
-        title: "Return Favors & Games",
-        detail:
-          "Curated keepsake hampers and interactive family celebration activities.",
-      },
-      {
-        title: "Photography Coordination",
-        detail:
-          "Candid family portraits and gentle lighting for timeless memories.",
-      },
-    ],
-    faqs: [
-      {
-        q: "Can you set up a traditional floral jhula for Dohale Jevan?",
-        a: "Yes! Traditional floral swings with fresh jasmine, roses, and ivory drapes are among our most requested setups.",
-      },
-    ],
-  },
-  {
-    slug: "corporate-event-management-nashik",
+    slug: "corporate-events",
     title: "Corporate Events",
     shortTitle: "Corporate Events",
     seoTitle: "Corporate Event Management in Nashik | Eternity Events",
-    heroHeading: "Corporate Event Management & Brand Galas in Nashik",
+    heroHeading: "Corporate Events & Brand Activations in Nashik",
     description:
-      "Conferences, annual galas, award nights, product launches, and brand activations executed with precision and polished AV production.",
+      "Conferences, annual general meetings, award nights, corporate galas, product launches, and brand activations executed with precision.",
     image: "/images/service-corporate-gala.png",
     capabilities: [
       {
-        title: "Conferences & Award Nights",
+        title: "Conferences, Seminars & AGMs",
         detail:
-          "Stage branding, LED video walls, concert-grade audio, and executive seating.",
+          "Structured stage branding, executive seating, delegate registration desks, and punctual schedule management.",
       },
       {
-        title: "Product Launches & Activations",
+        title: "Annual Galas & Award Nights",
         detail:
-          "Exhibition stalls, store openings, experiential booths, and media backdrops.",
+          "Formal gala dining, themed stage lighting, trophy presentation flow, and red-carpet hospitality.",
       },
       {
-        title: "Artist & Anchor Management",
+        title: "Product Launches & Store Openings",
         detail:
-          "Professional emcees, keynote coordination, live bands, and DJs.",
+          "Experiential brand activations, exhibition stalls, media backdrops, and promotional setups.",
       },
       {
-        title: "Hospitality & Logistics",
+        title: "Corporate Gifting & Hospitality",
         detail:
-          "Delegate registration desks, corporate gifting, and multi-cuisine gala dining.",
+          "Curated executive welcome hampers, multi-cuisine F&B coordination, and guest logistics.",
       },
     ],
     faqs: [
       {
-        q: "Do you provide LED walls, sound, and technical crew?",
-        a: "Yes, we manage full AV production including LED walls, truss lighting, microphones, and power backup.",
+        q: "Do you handle end-to-end corporate gala production?",
+        a: "Yes, we manage venue sourcing, stage branding, audio-visuals, emcees, hospitality, and full on-site coordination.",
       },
     ],
   },
   {
-    slug: "haldi-decoration-nashik",
-    title: "Engagement & Haldi",
-    shortTitle: "Engagement & Haldi",
-    seoTitle: "Haldi & Engagement Decoration in Nashik | Eternity Events",
-    heroHeading: "Vibrant Haldi, Mehendi & Engagement Decor in Nashik",
+    slug: "social-and-private-events",
+    title: "Social and Private Events",
+    shortTitle: "Social & Private Events",
+    seoTitle: "Social & Private Event Planners in Nashik | Eternity Events",
+    heroHeading: "Social and Private Events in Nashik",
     description:
-      "Sun-drenched marigold installations, brass urlis, floral canopies, ring ceremony stages, and energetic sangeet lighting.",
-    image: "/images/service-engagement-haldi.png",
+      "Milestone birthdays, anniversaries, baby showers (Dohale Jevan), naming ceremonies, and intimate romantic celebrations tailored to your family.",
+    image: "/images/service-birthday-celebration.png",
     capabilities: [
       {
-        title: "Haldi & Mehendi Styling",
+        title: "Birthdays & Anniversaries",
         detail:
-          "Marigold backdrops, brass vessels, cane seating, and colorful drape canopies.",
+          "Custom theme backdrops, pastel & gold balloon architecture, LED neon signage, and dessert table styling.",
       },
       {
-        title: "Ring Ceremony Stages",
+        title: "Baby Showers & Dohale Jevan",
         detail:
-          "Romantic floral arches, neon monograms, and candlelit cocktail lounges.",
+          "Traditional floral swings (jhula), Namkaran setups, baby arrival welcomes, and return favor hampers.",
       },
       {
-        title: "Dhol, Tasha & Folk Touches",
+        title: "Surprise & Romantic Setups",
         detail:
-          "Traditional welcome troupes, phoolon ki chadar, and joyful baraat coordination.",
+          "Candlelight room styling, private terrace dinners, and bespoke proposal setups.",
       },
       {
-        title: "Sangeet Production",
+        title: "Intimate Family Hospitality",
         detail:
-          "Dance floor trussing, cold pyros, and synchronized sound & lighting.",
+          "Punctual home, lawn, or banquet setup and teardown with interactive family entertainment.",
       },
     ],
     faqs: [
       {
-        q: "Can you manage Haldi in the morning and Sangeet the same evening?",
-        a: "Yes, our production crew plans rapid venue turnarounds or parallel zone setups so every function starts on time.",
+        q: "Do you organize both intimate home setups and large banquet parties?",
+        a: "Yes, we design intimate apartment setups as well as large banquet milestone celebrations.",
+      },
+    ],
+  },
+  {
+    slug: "entertainment-and-artist-management",
+    title: "Entertainment and Artist Management",
+    shortTitle: "Entertainment & Artist Management",
+    seoTitle: "Entertainment & Artist Management in Nashik | Eternity Events",
+    heroHeading: "Entertainment and Artist Management",
+    description:
+      "Curated live singers, celebrity appearances, emcees/anchors, DJs, dance troupes, and traditional folk ensembles for weddings and corporate galas.",
+    image: "/images/service-engagement-haldi.png",
+    capabilities: [
+      {
+        title: "Live Bands, Singers & DJs",
+        detail:
+          "High-energy Sangeet DJs, acoustic sufi ensembles, and live concert performers.",
+      },
+      {
+        title: "Anchors, Emcees & Celebrity Coordination",
+        detail:
+          "Experienced hosts, corporate moderators, and end-to-end celebrity hospitality & rider management.",
+      },
+      {
+        title: "Traditional Folk & Baraat Troupes",
+        detail:
+          "Dhol-tasha squads, brass bands, shehnai players, and choreographed cultural welcome troupes.",
+      },
+      {
+        title: "Show Flow & Artist Logistics",
+        detail:
+          "Soundcheck scheduling, green-room hospitality, travel coordination, and stage cue management.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you handle artist travel, hospitality, and technical riders?",
+        a: "Yes, our team manages artist bookings, soundchecks, green-room arrangements, and full stage cueing.",
+      },
+    ],
+  },
+  {
+    slug: "event-production-and-technical-management",
+    title: "Event Production and Technical Management",
+    shortTitle: "Event Production & Technicals",
+    seoTitle: "Event Production & Technical Management in Nashik | Eternity Events",
+    heroHeading: "Event Production and Technical Management",
+    description:
+      "Concert-grade sound systems, trussing, architectural lighting, LED video walls, staging, and power backup engineered for flawless live events.",
+    image: "/images/services-hero-banner.png",
+    capabilities: [
+      {
+        title: "Audio-Visuals & LED Video Walls",
+        detail:
+          "High-brightness LED backdrops, crisp line-array sound systems, and wireless mic management.",
+      },
+      {
+        title: "Trussing & Concert Lighting",
+        detail:
+          "Architectural uplighting, moving heads, warm ambient wash, and synchronized Sangeet light shows.",
+      },
+      {
+        title: "Custom Staging & Structural Fabrication",
+        detail:
+          "Multi-level stages, acrylic dance floors, weather-safe canopies, and custom set carpentry.",
+      },
+      {
+        title: "Power Backup & Technical Crew",
+        detail:
+          "Silent generator backups, cabling safety, and dedicated on-site sound and lighting engineers.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you handle technical production for outdoor lawns and resorts?",
+        a: "Yes, we provide complete trussing, outdoor-rated lighting, sound, LED walls, and silent generator backups.",
       },
     ],
   },
