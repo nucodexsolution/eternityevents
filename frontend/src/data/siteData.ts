@@ -9,8 +9,8 @@ export const SITE_INFO = {
   phones: ["+91 70306 44067", "+91 77748 02030"],
   primaryPhone: "+91 70306 44067",
   whatsappNumber: "917030644067",
-  emails: ["eternityevent7@gmail.com", "eternityevents7@gmail.com"],
-  primaryEmail: "eternityevent7@gmail.com",
+  emails: ["eternityevents7@gmail.com"],
+  primaryEmail: "eternityevents7@gmail.com",
   workingHours: "Mon – Sun: 10:00 AM – 8:00 PM",
   socials: {
     instagram: "https://www.instagram.com/eternityeventss/",
